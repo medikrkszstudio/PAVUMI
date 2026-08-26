@@ -1,0 +1,2508 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+    <meta charset="UTF-8">
+
+    <meta
+        name="viewport"
+        content="width=device-width, initial-scale=1.0"
+    >
+
+    <title>PAVUMİ | Kahve ve Tatlı</title>
+
+    <link
+        rel="preconnect"
+        href="https://fonts.googleapis.com"
+    >
+
+    <link
+        rel="preconnect"
+        href="https://fonts.gstatic.com"
+        crossorigin
+    >
+
+    <link
+        href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:wght@500;600;700&display=swap"
+        rel="stylesheet"
+    >
+
+    <!-- Font Awesome: sosyal medya ve uyumlu ikonlar -->
+    <link
+        rel="stylesheet"
+        href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.6.0/css/all.min.css"
+    >
+
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+
+<!-- =========================
+     NAVBAR
+========================= -->
+
+<header class="navbar">
+
+    <a href="#anasayfa" class="brand">
+
+        <div class="brand-icon">
+            P
+        </div>
+
+        <span class="brand-name">
+            PAVUMİ
+        </span>
+
+    </a>
+
+
+    <nav class="nav-links">
+
+        <a href="#anasayfa">
+            Ana Sayfa
+        </a>
+
+        <a href="#menu">
+            Menü
+        </a>
+
+        <a href="#hikayemiz">
+            Hikayemiz
+        </a>
+
+        <a href="#iletisim">
+            Bizi Takip Et
+        </a>
+
+    </nav>
+
+
+    <div class="nav-actions">
+
+        <button
+            id="favoriteButton"
+            class="nav-text-btn nav-icon-btn"
+            type="button"
+            aria-label="Favoriler"
+        >
+            <i class="fa-regular fa-heart"></i>
+            <span>Favoriler</span>
+
+            <span
+                id="favoriteCount"
+                class="nav-count"
+            >
+                0
+            </span>
+        </button>
+
+
+        <button
+            id="cartButton"
+            class="nav-text-btn nav-icon-btn"
+            type="button"
+            aria-label="Sepet"
+        >
+            <i class="fa-solid fa-bag-shopping"></i>
+            <span>Sepet</span>
+
+            <span
+                id="cartCount"
+                class="nav-count"
+            >
+                0
+            </span>
+        </button>
+
+
+        <button
+            id="orderButton"
+            class="order-top-btn"
+            type="button"
+        >
+            Sipariş Ver
+        </button>
+
+    </div>
+
+</header>
+
+
+<!-- =========================
+     HERO
+========================= -->
+
+<main>
+
+
+<section
+    id="anasayfa"
+    class="hero"
+>
+
+    <div class="hero-content">
+
+        <p class="eyebrow">
+            HER YUDUMDA BİR HİKÂYE
+        </p>
+
+
+        <h1>
+            Kahvenin en
+            <span>güzel hâli.</span>
+        </h1>
+
+
+        <p class="hero-text">
+            PAVUMİ'de her fincan, iyi kahvenin sıcaklığıyla
+            tatlı bir mola vermen için hazırlanır. Sevdiğin
+            lezzetleri keşfet, kendi kahveni oluştur ve
+            anın tadını çıkar.
+        </p>
+
+
+        <div class="hero-buttons">
+
+            <a
+                href="#menu"
+                class="primary-btn"
+            >
+                Menüyü Keşfet
+            </a>
+
+
+            <button
+                id="openOrderFromSection"
+                class="secondary-btn"
+                type="button"
+            >
+                Siparişe Başla
+            </button>
+
+        </div>
+
+
+        <div class="hero-stats">
+
+            <div class="stat">
+                <strong>20+</strong>
+                <span>Kahve Çeşidi</span>
+            </div>
+
+            <div class="stat-line"></div>
+
+            <div class="stat">
+                <strong>15+</strong>
+                <span>Tatlı Seçeneği</span>
+            </div>
+
+            <div class="stat-line"></div>
+
+            <div class="stat">
+                <strong>%100</strong>
+                <span>PAVUMİ Keyfi</span>
+            </div>
+
+        </div>
+
+    </div>
+
+
+    <!-- HERO VISUAL -->
+
+    <div class="hero-visual">
+
+
+        <div class="coffee-glow"></div>
+
+
+        <!-- GERCEKCI KAHVE -->
+
+        <div class="coffee-scene">
+
+            <div class="steam steam-1"></div>
+            <div class="steam steam-2"></div>
+            <div class="steam steam-3"></div>
+
+
+            <div class="coffee-cup">
+
+                <div class="cup-body"></div>
+
+                <div class="coffee-top">
+                    <div class="coffee-liquid"></div>
+                    <div class="coffee-foam"></div>
+                </div>
+
+                <div class="cup-logo">
+                    P
+                </div>
+
+                <div class="cup-handle"></div>
+
+                <div class="cup-shadow"></div>
+
+            </div>
+
+        </div>
+
+
+        <!-- GERCEKCI TATLI TABAGI -->
+
+        <div class="dessert-scene">
+
+            <div class="dessert-plate"></div>
+
+            <div class="real-dessert">
+
+                <div class="dessert-layer cocoa-layer"></div>
+
+                <div class="dessert-layer cream-layer"></div>
+
+                <div class="dessert-layer cake-layer"></div>
+
+                <div
+                    class="dessert-layer cream-layer second-cream"
+                ></div>
+
+                <div
+                    class="dessert-layer bottom-cake"
+                ></div>
+
+                <div class="dessert-cocoa"></div>
+
+                <div class="dessert-cream-top"></div>
+
+            </div>
+
+        </div>
+
+
+        <!-- YUZEN BILGI KARTLARI -->
+
+        <div class="floating-card card-dessert">
+
+            <div class="card-icon">
+                🍰
+            </div>
+
+            <div class="card-text">
+                <strong>Tatlı Bir Mola</strong>
+                <span>Günün en güzel zamanı</span>
+            </div>
+
+        </div>
+
+
+        <div class="floating-card card-love">
+
+            <div class="card-icon love-icon">
+                ♥
+            </div>
+
+            <div class="card-text">
+                <strong>Made With Love</strong>
+                <span>Her fincan özenle hazır</span>
+            </div>
+
+        </div>
+
+
+        <div class="floating-card card-bean">
+
+            <div class="card-icon">
+                <i class="fa-solid fa-seedling"></i>
+            </div>
+
+            <div class="card-text">
+                <strong>Taze Çekirdek</strong>
+                <span>Her gün taptaze</span>
+            </div>
+
+        </div>
+
+
+        <!-- ANIMASYONLU KAHVE CEKIRDEKLERI -->
+
+        <div class="bean bean-1"></div>
+        <div class="bean bean-2"></div>
+        <div class="bean bean-3"></div>
+        <div class="bean bean-4"></div>
+        <div class="bean bean-5"></div>
+
+    </div>
+
+</section>
+
+
+<!-- =========================
+     MENU
+========================= -->
+
+<section
+    id="menu"
+    class="menu-section"
+>
+
+    <div class="section-heading">
+
+        <p class="section-kicker">
+            PAVUMİ MENÜ
+        </p>
+
+        <h2>
+            Sevdiğin lezzeti
+            <span>bul.</span>
+        </h2>
+
+        <p>
+            Sıcak kahvelerden buz gibi içeceklere,
+            günlük hazırlanan tatlılardan özel PAVUMİ
+            lezzetlerine kadar keşfedecek çok şey var.
+        </p>
+
+    </div>
+
+
+    <div class="menu-tools">
+
+
+        <!-- ARAMA -->
+
+        <div class="search-box">
+
+            <span>
+                <i class="fa-solid fa-magnifying-glass"></i>
+            </span>
+
+            <input
+                id="menuSearch"
+                type="search"
+                placeholder="Menüde ara..."
+                autocomplete="off"
+            >
+
+            <button
+                id="clearSearch"
+                type="button"
+                aria-label="Aramayı temizle"
+            >
+                ×
+            </button>
+
+        </div>
+
+
+        <!-- MENU FAVORI VE SEPET -->
+
+        <div class="menu-quick-actions">
+
+            <button
+                id="menuFavoriteButton"
+                class="quick-action-btn quick-icon-btn"
+                type="button"
+            >
+                <i class="fa-regular fa-heart"></i>
+                Favoriler
+            </button>
+
+
+            <button
+                id="menuCartButton"
+                class="quick-action-btn quick-icon-btn"
+                type="button"
+            >
+                <i class="fa-solid fa-bag-shopping"></i>
+                Sepetim
+            </button>
+
+        </div>
+
+
+        <!-- FILTRELER -->
+
+        <div class="filter-buttons">
+
+            <button
+                class="filter-btn active"
+                data-filter="all"
+                type="button"
+            >
+                Tümü
+            </button>
+
+            <button
+                class="filter-btn"
+                data-filter="hot"
+                type="button"
+            >
+                Sıcak Kahveler
+            </button>
+
+            <button
+                class="filter-btn"
+                data-filter="cold"
+                type="button"
+            >
+                Soğuk Kahveler
+            </button>
+
+            <button
+                class="filter-btn"
+                data-filter="dessert"
+                type="button"
+            >
+                Tatlılar
+            </button>
+
+        </div>
+
+    </div>
+
+
+    <!-- =========================
+         SICAK KAHVELER
+    ========================= -->
+
+    <div
+        class="menu-category"
+        data-category-section="hot"
+    >
+
+        <div class="category-top">
+
+            <div>
+
+                <p class="category-kicker">
+                    SICACIK LEZZETLER
+                </p>
+
+                <h3>
+                    Sıcak Kahveler
+                </h3>
+
+            </div>
+
+
+            <div class="slider-controls">
+
+                <button
+                    class="slider-arrow"
+                    data-slider="hotSlider"
+                    data-direction="-1"
+                    type="button"
+                    aria-label="Önceki"
+                >
+                    ←
+                </button>
+
+                <button
+                    class="slider-arrow"
+                    data-slider="hotSlider"
+                    data-direction="1"
+                    type="button"
+                    aria-label="Sonraki"
+                >
+                    →
+                </button>
+
+            </div>
+
+        </div>
+
+
+        <div
+            id="hotSlider"
+            class="menu-slider"
+        >
+
+
+            <!-- ESPRESSO -->
+
+            <article
+                class="product-card"
+                data-name="Espresso"
+                data-price="95"
+                data-icon="☕"
+                data-category="hot"
+            >
+
+                <button
+                    class="favorite-card-btn"
+                    type="button"
+                    aria-label="Favorilere ekle"
+                >
+                    ♡
+                </button>
+
+                <div class="drink-icon">
+                    ☕
+                </div>
+
+                <h4>Espresso</h4>
+
+                <p>
+                    Yoğun aromalı, güçlü ve dengeli
+                    PAVUMİ espresso.
+                </p>
+
+                <strong class="price">
+                    ₺95
+                </strong>
+
+                <button
+                    class="options-toggle-btn"
+                    type="button"
+                >
+                    Seçenekler
+                    <i class="fa-solid fa-chevron-down"></i>
+                </button>
+
+                <div class="product-options">
+
+                    <select class="size-select">
+                        <option value="Tek Shot">
+                            Tek Shot
+                        </option>
+                        <option value="Double Shot">
+                            Double Shot
+                        </option>
+                        <option value="Triple Shot">
+                            Triple Shot
+                        </option>
+                    </select>
+
+                    <select class="extra-select">
+                        <option value="Standart">
+                            Standart
+                        </option>
+                        <option value="Ekstra Shot">
+                            + Ekstra Shot
+                        </option>
+                    </select>
+
+                </div>
+
+                <button
+                    class="add-cart-btn"
+                    type="button"
+                >
+                    Sepete Ekle
+                </button>
+
+            </article>
+
+
+            <!-- AMERICANO -->
+
+            <article
+                class="product-card"
+                data-name="Americano"
+                data-price="110"
+                data-icon="☕"
+                data-category="hot"
+            >
+
+                <button
+                    class="favorite-card-btn"
+                    type="button"
+                >
+                    ♡
+                </button>
+
+                <div class="drink-icon">
+                    ☕
+                </div>
+
+                <h4>Americano</h4>
+
+                <p>
+                    Espresso ve sıcak suyun sade,
+                    uzun içimli birleşimi.
+                </p>
+
+                <strong class="price">
+                    ₺110
+                </strong>
+
+                <button
+                    class="options-toggle-btn"
+                    type="button"
+                >
+                    Seçenekler
+                    <i class="fa-solid fa-chevron-down"></i>
+                </button>
+
+                <div class="product-options">
+
+                    <select class="size-select">
+                        <option value="Küçük">
+                            Küçük
+                        </option>
+                        <option value="Orta">
+                            Orta
+                        </option>
+                        <option value="Büyük">
+                            Büyük
+                        </option>
+                    </select>
+
+                    <select class="extra-select">
+                        <option value="Standart">
+                            Standart
+                        </option>
+                        <option value="Ekstra Shot">
+                            Ekstra Shot
+                        </option>
+                    </select>
+
+                </div>
+
+                <button
+                    class="add-cart-btn"
+                    type="button"
+                >
+                    Sepete Ekle
+                </button>
+
+            </article>
+
+
+            <!-- LATTE -->
+
+            <article
+                class="product-card"
+                data-name="Caffe Latte"
+                data-price="135"
+                data-icon="🥛"
+                data-category="hot"
+            >
+
+                <button
+                    class="favorite-card-btn"
+                    type="button"
+                >
+                    ♡
+                </button>
+
+                <div class="drink-icon">
+                    🥛
+                </div>
+
+                <h4>Caffè Latte</h4>
+
+                <p>
+                    Yumuşacık süt ve yoğun espresso
+                    dengesi.
+                </p>
+
+                <strong class="price">
+                    ₺135
+                </strong>
+
+                <button
+                    class="options-toggle-btn"
+                    type="button"
+                >
+                    Seçenekler
+                    <i class="fa-solid fa-chevron-down"></i>
+                </button>
+
+                <div class="product-options">
+
+                    <select class="size-select">
+                        <option value="Küçük">
+                            Küçük
+                        </option>
+                        <option value="Orta">
+                            Orta
+                        </option>
+                        <option value="Büyük">
+                            Büyük
+                        </option>
+                    </select>
+
+                    <select class="milk-select">
+                        <option value="Normal Süt">
+                            Normal Süt
+                        </option>
+                        <option value="Laktozsuz Süt">
+                            Laktozsuz Süt
+                        </option>
+                        <option value="Badem Sütü">
+                            Badem Sütü
+                        </option>
+                        <option value="Yulaf Sütü">
+                            Yulaf Sütü
+                        </option>
+                    </select>
+
+                    <select class="extra-select">
+                        <option value="Şekersiz">
+                            Şekersiz
+                        </option>
+                        <option value="Az Şekerli">
+                            Az Şekerli
+                        </option>
+                        <option value="Şekerli">
+                            Şekerli
+                        </option>
+                        <option value="Vanilya Şurubu">
+                            Vanilya Şurubu
+                        </option>
+                    </select>
+
+                </div>
+
+                <button
+                    class="add-cart-btn"
+                    type="button"
+                >
+                    Sepete Ekle
+                </button>
+
+            </article>
+
+
+            <!-- CAPPUCCINO -->
+
+            <article
+                class="product-card"
+                data-name="Cappuccino"
+                data-price="140"
+                data-icon="☕"
+                data-category="hot"
+            >
+
+                <button
+                    class="favorite-card-btn"
+                    type="button"
+                >
+                    ♡
+                </button>
+
+                <div class="drink-icon">
+                    ☕
+                </div>
+
+                <h4>Cappuccino</h4>
+
+                <p>
+                    Yoğun espresso, sıcak süt ve
+                    kadifemsi köpük.
+                </p>
+
+                <strong class="price">
+                    ₺140
+                </strong>
+
+                <button
+                    class="options-toggle-btn"
+                    type="button"
+                >
+                    Seçenekler
+                    <i class="fa-solid fa-chevron-down"></i>
+                </button>
+
+                <div class="product-options">
+
+                    <select class="size-select">
+                        <option value="Orta">
+                            Orta
+                        </option>
+                        <option value="Büyük">
+                            Büyük
+                        </option>
+                    </select>
+
+                    <select class="milk-select">
+                        <option value="Normal Süt">
+                            Normal Süt
+                        </option>
+                        <option value="Laktozsuz Süt">
+                            Laktozsuz Süt
+                        </option>
+                        <option value="Yulaf Sütü">
+                            Yulaf Sütü
+                        </option>
+                    </select>
+
+                </div>
+
+                <button
+                    class="add-cart-btn"
+                    type="button"
+                >
+                    Sepete Ekle
+                </button>
+
+            </article>
+
+
+            <!-- FLAT WHITE -->
+
+            <article
+                class="product-card"
+                data-name="Flat White"
+                data-price="145"
+                data-icon="🤎"
+                data-category="hot"
+            >
+
+                <button
+                    class="favorite-card-btn"
+                    type="button"
+                >
+                    ♡
+                </button>
+
+                <div class="drink-icon">
+                    🤎
+                </div>
+
+                <h4>Flat White</h4>
+
+                <p>
+                    Güçlü kahve karakteri ve ince
+                    dokulu süt köpüğü.
+                </p>
+
+                <strong class="price">
+                    ₺145
+                </strong>
+
+                <button
+                    class="options-toggle-btn"
+                    type="button"
+                >
+                    Seçenekler
+                    <i class="fa-solid fa-chevron-down"></i>
+                </button>
+
+                <div class="product-options">
+
+                    <select class="size-select">
+                        <option value="Orta">
+                            Orta
+                        </option>
+                        <option value="Büyük">
+                            Büyük
+                        </option>
+                    </select>
+
+                    <select class="milk-select">
+                        <option value="Normal Süt">
+                            Normal Süt
+                        </option>
+                        <option value="Laktozsuz Süt">
+                            Laktozsuz Süt
+                        </option>
+                        <option value="Badem Sütü">
+                            Badem Sütü
+                        </option>
+                    </select>
+
+                </div>
+
+                <button
+                    class="add-cart-btn"
+                    type="button"
+                >
+                    Sepete Ekle
+                </button>
+
+            </article>
+
+
+            <!-- MOCHA -->
+
+            <article
+                class="product-card"
+                data-name="Mocha"
+                data-price="155"
+                data-icon="🍫"
+                data-category="hot"
+            >
+
+                <button
+                    class="favorite-card-btn"
+                    type="button"
+                >
+                    ♡
+                </button>
+
+                <div class="drink-icon">
+                    🍫
+                </div>
+
+                <h4>Mocha</h4>
+
+                <p>
+                    Espresso, süt ve çikolatanın
+                    tatlı uyumu.
+                </p>
+
+                <strong class="price">
+                    ₺155
+                </strong>
+
+                <button
+                    class="options-toggle-btn"
+                    type="button"
+                >
+                    Seçenekler
+                    <i class="fa-solid fa-chevron-down"></i>
+                </button>
+
+                <div class="product-options">
+
+                    <select class="size-select">
+                        <option value="Orta">
+                            Orta
+                        </option>
+                        <option value="Büyük">
+                            Büyük
+                        </option>
+                    </select>
+
+                    <select class="milk-select">
+                        <option value="Normal Süt">
+                            Normal Süt
+                        </option>
+                        <option value="Yulaf Sütü">
+                            Yulaf Sütü
+                        </option>
+                    </select>
+
+                    <select class="extra-select">
+                        <option value="Standart Çikolata">
+                            Standart Çikolata
+                        </option>
+                        <option value="Ekstra Çikolata">
+                            Ekstra Çikolata
+                        </option>
+                    </select>
+
+                </div>
+
+                <button
+                    class="add-cart-btn"
+                    type="button"
+                >
+                    Sepete Ekle
+                </button>
+
+            </article>
+
+
+            <!-- CARAMEL LATTE -->
+
+            <article
+                class="product-card"
+                data-name="Caramel Latte"
+                data-price="160"
+                data-icon="🍮"
+                data-category="hot"
+            >
+
+                <button
+                    class="favorite-card-btn"
+                    type="button"
+                >
+                    ♡
+                </button>
+
+                <div class="drink-icon">
+                    🍮
+                </div>
+
+                <h4>Caramel Latte</h4>
+
+                <p>
+                    Sıcak latte üzerinde yumuşak
+                    karamel dokunuşu.
+                </p>
+
+                <strong class="price">
+                    ₺160
+                </strong>
+
+                <button
+                    class="options-toggle-btn"
+                    type="button"
+                >
+                    Seçenekler
+                    <i class="fa-solid fa-chevron-down"></i>
+                </button>
+
+                <div class="product-options">
+
+                    <select class="size-select">
+                        <option value="Orta">
+                            Orta
+                        </option>
+                        <option value="Büyük">
+                            Büyük
+                        </option>
+                    </select>
+
+                    <select class="milk-select">
+                        <option value="Normal Süt">
+                            Normal Süt
+                        </option>
+                        <option value="Laktozsuz Süt">
+                            Laktozsuz Süt
+                        </option>
+                        <option value="Badem Sütü">
+                            Badem Sütü
+                        </option>
+                    </select>
+
+                    <select class="extra-select">
+                        <option value="Normal Karamel">
+                            Normal Karamel
+                        </option>
+                        <option value="Ekstra Karamel">
+                            Ekstra Karamel
+                        </option>
+                    </select>
+
+                </div>
+
+                <button
+                    class="add-cart-btn"
+                    type="button"
+                >
+                    Sepete Ekle
+                </button>
+
+            </article>
+
+        </div>
+
+    </div>
+
+
+    <!-- =========================
+         SOGUK KAHVELER
+    ========================= -->
+
+    <div
+        class="menu-category"
+        data-category-section="cold"
+    >
+
+        <div class="category-top">
+
+            <div>
+
+                <p class="category-kicker">
+                    BUZ GİBİ KEYİF
+                </p>
+
+                <h3>
+                    Soğuk Kahveler
+                </h3>
+
+            </div>
+
+
+            <div class="slider-controls">
+
+                <button
+                    class="slider-arrow"
+                    data-slider="coldSlider"
+                    data-direction="-1"
+                    type="button"
+                >
+                    ←
+                </button>
+
+                <button
+                    class="slider-arrow"
+                    data-slider="coldSlider"
+                    data-direction="1"
+                    type="button"
+                >
+                    →
+                </button>
+
+            </div>
+
+        </div>
+
+
+        <div
+            id="coldSlider"
+            class="menu-slider"
+        >
+
+
+            <!-- ICED AMERICANO -->
+
+            <article
+                class="product-card"
+                data-name="Iced Americano"
+                data-price="125"
+                data-icon="🧊"
+                data-category="cold"
+            >
+
+                <button class="favorite-card-btn" type="button">
+                    ♡
+                </button>
+
+                <div class="drink-icon">
+                    🧊
+                </div>
+
+                <h4>Iced Americano</h4>
+
+                <p>
+                    Yoğun espresso ve bol buzla
+                    ferah bir klasik.
+                </p>
+
+                <strong class="price">₺125</strong>
+
+                <button class="options-toggle-btn" type="button">
+                    Seçenekler
+                    <i class="fa-solid fa-chevron-down"></i>
+                </button>
+
+                <div class="product-options">
+
+                    <select class="size-select">
+                        <option value="Orta">Orta</option>
+                        <option value="Büyük">Büyük</option>
+                    </select>
+
+                    <select class="extra-select">
+                        <option value="Normal Buz">Normal Buz</option>
+                        <option value="Az Buz">Az Buz</option>
+                        <option value="Bol Buz">Bol Buz</option>
+                    </select>
+
+                </div>
+
+                <button class="add-cart-btn" type="button">
+                    Sepete Ekle
+                </button>
+
+            </article>
+
+
+            <!-- ICED LATTE -->
+
+            <article
+                class="product-card"
+                data-name="Iced Latte"
+                data-price="145"
+                data-icon="🥛"
+                data-category="cold"
+            >
+
+                <button class="favorite-card-btn" type="button">
+                    ♡
+                </button>
+
+                <div class="drink-icon">
+                    🥛
+                </div>
+
+                <h4>Iced Latte</h4>
+
+                <p>
+                    Espresso, süt ve buzun yumuşak,
+                    ferah uyumu.
+                </p>
+
+                <strong class="price">₺145</strong>
+
+                <button class="options-toggle-btn" type="button">
+                    Seçenekler
+                    <i class="fa-solid fa-chevron-down"></i>
+                </button>
+
+                <div class="product-options">
+
+                    <select class="size-select">
+                        <option value="Orta">Orta</option>
+                        <option value="Büyük">Büyük</option>
+                    </select>
+
+                    <select class="milk-select">
+                        <option value="Normal Süt">Normal Süt</option>
+                        <option value="Laktozsuz Süt">Laktozsuz Süt</option>
+                        <option value="Badem Sütü">Badem Sütü</option>
+                        <option value="Yulaf Sütü">Yulaf Sütü</option>
+                    </select>
+
+                    <select class="extra-select">
+                        <option value="Şekersiz">Şekersiz</option>
+                        <option value="Az Şekerli">Az Şekerli</option>
+                        <option value="Vanilyalı">Vanilyalı</option>
+                    </select>
+
+                </div>
+
+                <button class="add-cart-btn" type="button">
+                    Sepete Ekle
+                </button>
+
+            </article>
+
+
+            <!-- ICED MOCHA -->
+
+            <article
+                class="product-card"
+                data-name="Iced Mocha"
+                data-price="165"
+                data-icon="🍫"
+                data-category="cold"
+            >
+
+                <button class="favorite-card-btn" type="button">
+                    ♡
+                </button>
+
+                <div class="drink-icon">
+                    🍫
+                </div>
+
+                <h4>Iced Mocha</h4>
+
+                <p>
+                    Soğuk espresso ve çikolatanın
+                    nefis buluşması.
+                </p>
+
+                <strong class="price">₺165</strong>
+
+                <button class="options-toggle-btn" type="button">
+                    Seçenekler
+                    <i class="fa-solid fa-chevron-down"></i>
+                </button>
+
+                <div class="product-options">
+
+                    <select class="size-select">
+                        <option value="Orta">Orta</option>
+                        <option value="Büyük">Büyük</option>
+                    </select>
+
+                    <select class="milk-select">
+                        <option value="Normal Süt">Normal Süt</option>
+                        <option value="Yulaf Sütü">Yulaf Sütü</option>
+                    </select>
+
+                    <select class="extra-select">
+                        <option value="Normal Çikolata">
+                            Normal Çikolata
+                        </option>
+                        <option value="Ekstra Çikolata">
+                            Ekstra Çikolata
+                        </option>
+                    </select>
+
+                </div>
+
+                <button class="add-cart-btn" type="button">
+                    Sepete Ekle
+                </button>
+
+            </article>
+
+
+            <!-- COLD BREW -->
+
+            <article
+                class="product-card"
+                data-name="Cold Brew"
+                data-price="155"
+                data-icon="🫘"
+                data-category="cold"
+            >
+
+                <button class="favorite-card-btn" type="button">
+                    ♡
+                </button>
+
+                <div class="drink-icon">
+                    🫘
+                </div>
+
+                <h4>Cold Brew</h4>
+
+                <p>
+                    Uzun saatler boyunca demlenen,
+                    pürüzsüz ve aromatik kahve.
+                </p>
+
+                <strong class="price">₺155</strong>
+
+                <button class="options-toggle-btn" type="button">
+                    Seçenekler
+                    <i class="fa-solid fa-chevron-down"></i>
+                </button>
+
+                <div class="product-options">
+
+                    <select class="size-select">
+                        <option value="Orta">Orta</option>
+                        <option value="Büyük">Büyük</option>
+                    </select>
+
+                    <select class="extra-select">
+                        <option value="Sade">Sade</option>
+                        <option value="Vanilyalı">Vanilyalı</option>
+                        <option value="Karamelli">Karamelli</option>
+                    </select>
+
+                </div>
+
+                <button class="add-cart-btn" type="button">
+                    Sepete Ekle
+                </button>
+
+            </article>
+
+
+            <!-- ICED CARAMEL LATTE -->
+
+            <article
+                class="product-card"
+                data-name="Iced Caramel Latte"
+                data-price="170"
+                data-icon="🍯"
+                data-category="cold"
+            >
+
+                <button class="favorite-card-btn" type="button">
+                    ♡
+                </button>
+
+                <div class="drink-icon">
+                    🍯
+                </div>
+
+                <h4>Iced Caramel Latte</h4>
+
+                <p>
+                    Buz, süt, espresso ve karamelin
+                    tatlı dengesi.
+                </p>
+
+                <strong class="price">₺170</strong>
+
+                <button class="options-toggle-btn" type="button">
+                    Seçenekler
+                    <i class="fa-solid fa-chevron-down"></i>
+                </button>
+
+                <div class="product-options">
+
+                    <select class="size-select">
+                        <option value="Orta">Orta</option>
+                        <option value="Büyük">Büyük</option>
+                    </select>
+
+                    <select class="milk-select">
+                        <option value="Normal Süt">Normal Süt</option>
+                        <option value="Laktozsuz Süt">Laktozsuz Süt</option>
+                        <option value="Badem Sütü">Badem Sütü</option>
+                    </select>
+
+                    <select class="extra-select">
+                        <option value="Normal Karamel">
+                            Normal Karamel
+                        </option>
+                        <option value="Ekstra Karamel">
+                            Ekstra Karamel
+                        </option>
+                    </select>
+
+                </div>
+
+                <button class="add-cart-btn" type="button">
+                    Sepete Ekle
+                </button>
+
+            </article>
+
+
+            <!-- AFFOGATO -->
+
+            <article
+                class="product-card"
+                data-name="Affogato"
+                data-price="175"
+                data-icon="🍨"
+                data-category="cold"
+            >
+
+                <button class="favorite-card-btn" type="button">
+                    ♡
+                </button>
+
+                <div class="drink-icon">
+                    🍨
+                </div>
+
+                <h4>Affogato</h4>
+
+                <p>
+                    Vanilyalı dondurma ve sıcak
+                    espresso ile eşsiz bir tat.
+                </p>
+
+                <strong class="price">₺175</strong>
+
+                <button class="options-toggle-btn" type="button">
+                    Seçenekler
+                    <i class="fa-solid fa-chevron-down"></i>
+                </button>
+
+                <div class="product-options">
+
+                    <select class="extra-select">
+                        <option value="Vanilyalı Dondurma">
+                            Vanilyalı Dondurma
+                        </option>
+                        <option value="Çikolatalı Dondurma">
+                            Çikolatalı Dondurma
+                        </option>
+                    </select>
+
+                    <select class="extra-select">
+                        <option value="1 Top">
+                            1 Top
+                        </option>
+                        <option value="2 Top">
+                            2 Top
+                        </option>
+                    </select>
+
+                </div>
+
+                <button class="add-cart-btn" type="button">
+                    Sepete Ekle
+                </button>
+
+            </article>
+
+        </div>
+
+    </div>
+
+
+    <!-- =========================
+         TATLILAR
+    ========================= -->
+
+    <div
+        class="menu-category"
+        data-category-section="dessert"
+    >
+
+        <div class="category-top">
+
+            <div>
+
+                <p class="category-kicker">
+                    TATLI BİR MOLA
+                </p>
+
+                <h3>
+                    Tatlılar
+                </h3>
+
+            </div>
+
+
+            <div class="slider-controls">
+
+                <button
+                    class="slider-arrow"
+                    data-slider="dessertSlider"
+                    data-direction="-1"
+                    type="button"
+                >
+                    ←
+                </button>
+
+                <button
+                    class="slider-arrow"
+                    data-slider="dessertSlider"
+                    data-direction="1"
+                    type="button"
+                >
+                    →
+                </button>
+
+            </div>
+
+        </div>
+
+
+        <div
+            id="dessertSlider"
+            class="menu-slider"
+        >
+
+
+            <article
+                class="product-card"
+                data-name="San Sebastian"
+                data-price="185"
+                data-icon="🍰"
+                data-category="dessert"
+            >
+
+                <button class="favorite-card-btn" type="button">
+                    ♡
+                </button>
+
+                <div class="food-icon">🍰</div>
+
+                <h4>San Sebastian</h4>
+
+                <p>
+                    Kremamsı iç dokusu ve karamelize
+                    üst katmanıyla özel cheesecake.
+                </p>
+
+                <strong class="price">₺185</strong>
+
+                <button class="options-toggle-btn" type="button">
+                    Seçenekler
+                    <i class="fa-solid fa-chevron-down"></i>
+                </button>
+
+                <div class="product-options">
+
+                    <select class="extra-select">
+                        <option value="Sade">Sade</option>
+                        <option value="Çikolata Soslu">
+                            Çikolata Soslu
+                        </option>
+                        <option value="Frambuaz Soslu">
+                            Frambuaz Soslu
+                        </option>
+                    </select>
+
+                </div>
+
+                <button class="add-cart-btn" type="button">
+                    Sepete Ekle
+                </button>
+
+            </article>
+
+
+            <article
+                class="product-card"
+                data-name="Tiramisu"
+                data-price="170"
+                data-icon="🍮"
+                data-category="dessert"
+            >
+
+                <button class="favorite-card-btn" type="button">
+                    ♡
+                </button>
+
+                <div class="food-icon">🍮</div>
+
+                <h4>Tiramisu</h4>
+
+                <p>
+                    Kahve aromalı katmanlar ve yumuşak
+                    mascarpone kreması.
+                </p>
+
+                <strong class="price">₺170</strong>
+
+                <button class="options-toggle-btn" type="button">
+                    Seçenekler
+                    <i class="fa-solid fa-chevron-down"></i>
+                </button>
+
+                <div class="product-options">
+
+                    <select class="extra-select">
+                        <option value="Kakaolu">Kakaolu</option>
+                        <option value="Ekstra Kahveli">
+                            Ekstra Kahveli
+                        </option>
+                    </select>
+
+                </div>
+
+                <button class="add-cart-btn" type="button">
+                    Sepete Ekle
+                </button>
+
+            </article>
+
+
+            <article
+                class="product-card"
+                data-name="Brownie"
+                data-price="145"
+                data-icon="🍫"
+                data-category="dessert"
+            >
+
+                <button class="favorite-card-btn" type="button">
+                    ♡
+                </button>
+
+                <div class="food-icon">🍫</div>
+
+                <h4>Brownie</h4>
+
+                <p>
+                    Yoğun çikolatalı, nemli ve sıcak
+                    servis edilen klasik brownie.
+                </p>
+
+                <strong class="price">₺145</strong>
+
+                <button class="options-toggle-btn" type="button">
+                    Seçenekler
+                    <i class="fa-solid fa-chevron-down"></i>
+                </button>
+
+                <div class="product-options">
+
+                    <select class="extra-select">
+                        <option value="Sade">Sade</option>
+                        <option value="Dondurmalı">
+                            Dondurmalı
+                        </option>
+                        <option value="Ekstra Çikolatalı">
+                            Ekstra Çikolatalı
+                        </option>
+                    </select>
+
+                </div>
+
+                <button class="add-cart-btn" type="button">
+                    Sepete Ekle
+                </button>
+
+            </article>
+
+
+            <article
+                class="product-card"
+                data-name="Cookie"
+                data-price="110"
+                data-icon="🍪"
+                data-category="dessert"
+            >
+
+                <button class="favorite-card-btn" type="button">
+                    ♡
+                </button>
+
+                <div class="food-icon">🍪</div>
+
+                <h4>Chocolate Cookie</h4>
+
+                <p>
+                    Bol çikolata parçalı, dışı hafif
+                    çıtır ve içi yumuşak.
+                </p>
+
+                <strong class="price">₺110</strong>
+
+                <button class="options-toggle-btn" type="button">
+                    Seçenekler
+                    <i class="fa-solid fa-chevron-down"></i>
+                </button>
+
+                <div class="product-options">
+
+                    <select class="extra-select">
+                        <option value="Klasik">Klasik</option>
+                        <option value="Double Chocolate">
+                            Double Chocolate
+                        </option>
+                        <option value="Fındıklı">
+                            Fındıklı
+                        </option>
+                    </select>
+
+                </div>
+
+                <button class="add-cart-btn" type="button">
+                    Sepete Ekle
+                </button>
+
+            </article>
+
+
+            <article
+                class="product-card"
+                data-name="Frambuazlı Cheesecake"
+                data-price="180"
+                data-icon="🍓"
+                data-category="dessert"
+            >
+
+                <button class="favorite-card-btn" type="button">
+                    ♡
+                </button>
+
+                <div class="food-icon">🍓</div>
+
+                <h4>Frambuazlı Cheesecake</h4>
+
+                <p>
+                    Yumuşak cheesecake üzerinde
+                    ferah frambuaz sosu.
+                </p>
+
+                <strong class="price">₺180</strong>
+
+                <button class="options-toggle-btn" type="button">
+                    Seçenekler
+                    <i class="fa-solid fa-chevron-down"></i>
+                </button>
+
+                <div class="product-options">
+
+                    <select class="extra-select">
+                        <option value="Standart">
+                            Standart
+                        </option>
+                        <option value="Ekstra Frambuaz">
+                            Ekstra Frambuaz
+                        </option>
+                    </select>
+
+                </div>
+
+                <button class="add-cart-btn" type="button">
+                    Sepete Ekle
+                </button>
+
+            </article>
+
+
+            <article
+                class="product-card"
+                data-name="Lotus Cheesecake"
+                data-price="190"
+                data-icon="🧁"
+                data-category="dessert"
+            >
+
+                <button class="favorite-card-btn" type="button">
+                    ♡
+                </button>
+
+                <div class="food-icon">🧁</div>
+
+                <h4>Lotus Cheesecake</h4>
+
+                <p>
+                    Karamelize bisküvi aroması ve
+                    yoğun kremamsı cheesecake.
+                </p>
+
+                <strong class="price">₺190</strong>
+
+                <button class="options-toggle-btn" type="button">
+                    Seçenekler
+                    <i class="fa-solid fa-chevron-down"></i>
+                </button>
+
+                <div class="product-options">
+
+                    <select class="extra-select">
+                        <option value="Standart">
+                            Standart
+                        </option>
+                        <option value="Ekstra Lotus Sos">
+                            Ekstra Lotus Sos
+                        </option>
+                    </select>
+
+                </div>
+
+                <button class="add-cart-btn" type="button">
+                    Sepete Ekle
+                </button>
+
+            </article>
+
+
+            <article
+                class="product-card"
+                data-name="Profiterol"
+                data-price="160"
+                data-icon="🥮"
+                data-category="dessert"
+            >
+
+                <button class="favorite-card-btn" type="button">
+                    ♡
+                </button>
+
+                <div class="food-icon">🥮</div>
+
+                <h4>Profiterol</h4>
+
+                <p>
+                    Yumuşak hamur topları, krema ve
+                    bol çikolata sosu.
+                </p>
+
+                <strong class="price">₺160</strong>
+
+                <button class="options-toggle-btn" type="button">
+                    Seçenekler
+                    <i class="fa-solid fa-chevron-down"></i>
+                </button>
+
+                <div class="product-options">
+
+                    <select class="extra-select">
+                        <option value="Normal Sos">
+                            Normal Sos
+                        </option>
+                        <option value="Bol Çikolata">
+                            Bol Çikolata
+                        </option>
+                    </select>
+
+                </div>
+
+                <button class="add-cart-btn" type="button">
+                    Sepete Ekle
+                </button>
+
+            </article>
+
+
+            <article
+                class="product-card"
+                data-name="Croissant"
+                data-price="125"
+                data-icon="🥐"
+                data-category="dessert"
+            >
+
+                <button class="favorite-card-btn" type="button">
+                    ♡
+                </button>
+
+                <div class="food-icon">🥐</div>
+
+                <h4>Butter Croissant</h4>
+
+                <p>
+                    Tereyağlı, kat kat ve taze
+                    hazırlanan Fransız klasiği.
+                </p>
+
+                <strong class="price">₺125</strong>
+
+                <button class="options-toggle-btn" type="button">
+                    Seçenekler
+                    <i class="fa-solid fa-chevron-down"></i>
+                </button>
+
+                <div class="product-options">
+
+                    <select class="extra-select">
+                        <option value="Sade">Sade</option>
+                        <option value="Çikolatalı">
+                            Çikolatalı
+                        </option>
+                        <option value="Bademli">
+                            Bademli
+                        </option>
+                    </select>
+
+                </div>
+
+                <button class="add-cart-btn" type="button">
+                    Sepete Ekle
+                </button>
+
+            </article>
+
+        </div>
+
+    </div>
+
+
+    <div
+        id="noResults"
+        class="no-results"
+    >
+        Aradığın lezzeti bulamadık. Başka bir şey
+        denemeye ne dersin?
+    </div>
+
+</section>
+
+
+<!-- =========================
+     HIKAYEMIZ
+========================= -->
+
+<section
+    id="hikayemiz"
+    class="story-section"
+>
+
+    <div class="story-visual">
+
+        <div class="story-cup">
+
+            <div class="story-coffee"></div>
+
+            <div class="story-cup-logo">
+                P
+            </div>
+
+        </div>
+
+        <div class="story-bean story-bean-1"></div>
+        <div class="story-bean story-bean-2"></div>
+        <div class="story-bean story-bean-3"></div>
+
+    </div>
+
+
+    <div class="story-content">
+
+        <p class="section-kicker">
+            BİZİM HİKÂYEMİZ
+        </p>
+
+        <h2>
+            Küçük bir mola,
+            <span>büyük bir keyif.</span>
+        </h2>
+
+        <p>
+            PAVUMİ, iyi kahvenin insanları bir araya
+            getirdiğine inanarak başladı. Her fincanda
+            özen, her tatlıda mutluluk ve her ziyarette
+            kendini evinde hissetmen için çalışıyoruz.
+        </p>
+
+        <p>
+            Çünkü bizim için kahve sadece bir içecek değil;
+            günün en güzel anlarından biridir.
+        </p>
+
+
+        <div class="story-actions">
+
+            <a
+                href="#anasayfa"
+                class="primary-btn"
+            >
+                PAVUMİ'ye Git
+            </a>
+
+        </div>
+
+    </div>
+
+</section>
+
+
+<!-- =========================
+     SIPARIS
+========================= -->
+
+<section class="order-section">
+
+    <div class="order-box">
+
+        <p class="section-kicker">
+            SENİN İÇİN HAZIR
+        </p>
+
+        <h2>
+            Bir fincan mutluluk
+            <span>seni bekliyor.</span>
+        </h2>
+
+        <p>
+            Sevdiğin kahveyi seç, kendi seçeneklerini
+            belirle ve PAVUMİ keyfini hemen başlat.
+        </p>
+
+        <div class="order-actions">
+
+            <a
+                href="#menu"
+                class="primary-btn"
+            >
+                PAVUMİ'yi Ziyaret Et
+            </a>
+
+        </div>
+
+    </div>
+
+</section>
+
+
+<!-- =========================
+     BIZI TAKIP ET
+========================= -->
+
+<section
+    id="iletisim"
+    class="contact-section"
+>
+
+    <div class="section-heading">
+
+        <p class="section-kicker">
+            PAVUMİ'Yİ TAKİP ET
+        </p>
+
+        <h2>
+            Her yerde
+            <span>PAVUMİ.</span>
+        </h2>
+
+        <p>
+            Yeni lezzetleri, günlük anları ve PAVUMİ
+            dünyasını takip etmeyi unutma.
+        </p>
+
+    </div>
+
+
+    <div class="social-cups">
+
+
+        <!-- INSTAGRAM -->
+
+        <a
+            href="#"
+            class="social-cup"
+            aria-label="Instagram"
+        >
+
+            <div class="mini-cup">
+
+                <span>
+                    P
+                </span>
+
+                <div class="social-logo instagram-logo">
+                    <i class="fa-brands fa-instagram"></i>
+                </div>
+
+            </div>
+
+            <strong>
+                Instagram
+            </strong>
+
+        </a>
+
+
+        <!-- TIKTOK -->
+
+        <a
+            href="#"
+            class="social-cup"
+            aria-label="TikTok"
+        >
+
+            <div class="mini-cup">
+
+                <span>
+                    P
+                </span>
+
+                <div class="social-logo tiktok-logo">
+                    <i class="fa-brands fa-tiktok"></i>
+                </div>
+
+            </div>
+
+            <strong>
+                TikTok
+            </strong>
+
+        </a>
+
+
+        <!-- WHATSAPP -->
+
+        <a
+            href="#"
+            class="social-cup"
+            aria-label="WhatsApp"
+        >
+
+            <div class="mini-cup">
+
+                <span>
+                    P
+                </span>
+
+                <div class="social-logo whatsapp-logo">
+                    <i class="fa-brands fa-whatsapp"></i>
+                </div>
+
+            </div>
+
+            <strong>
+                WhatsApp
+            </strong>
+
+        </a>
+
+
+        <!-- KONUM -->
+
+        <a
+            href="#"
+            class="social-cup"
+            aria-label="Konum"
+        >
+
+            <div class="mini-cup">
+
+                <span>
+                    P
+                </span>
+
+                <div class="social-logo location-logo">
+                    <i class="fa-solid fa-location-dot"></i>
+                </div>
+
+            </div>
+
+            <strong>
+                Konum
+            </strong>
+
+        </a>
+
+    </div>
+
+</section>
+
+
+</main>
+
+
+<!-- =========================
+     FOOTER
+========================= -->
+
+<footer class="footer">
+
+    <div class="footer-brand">
+        PAVUMİ
+    </div>
+
+    <p>
+        © 2026 PAVUMİ. Her fincanda sevgi.
+    </p>
+
+    <div class="footer-links">
+
+        <a href="#anasayfa">
+            Ana Sayfa
+        </a>
+
+        <a href="#menu">
+            Menü
+        </a>
+
+        <a href="#hikayemiz">
+            Hikayemiz
+        </a>
+
+    </div>
+
+</footer>
+
+
+<!-- =========================
+     SIPARIS MODAL
+========================= -->
+
+<div
+    id="orderModal"
+    class="modal"
+>
+
+    <div class="modal-box">
+
+        <button
+            id="closeModal"
+            class="modal-close"
+            type="button"
+            aria-label="Kapat"
+        >
+            ×
+        </button>
+
+        <p class="modal-kicker">
+            PAVUMİ SİPARİŞ
+        </p>
+
+        <h2>
+            Lezzetini seç.
+        </h2>
+
+        <p class="modal-text">
+            Menümüzdeki sıcak kahveleri, soğuk içecekleri
+            ve tatlıları keşfet. Her üründe seçenekler
+            bölümünden kendi siparişini oluşturabilirsin.
+        </p>
+
+        <div class="modal-actions">
+
+            <a
+                href="#menu"
+                class="primary-btn"
+                data-close="orderModal"
+            >
+                Menüyü Aç
+            </a>
+
+            <button
+                id="openCartFromModal"
+                class="secondary-btn"
+                type="button"
+            >
+                Sepete Git
+            </button>
+
+        </div>
+
+    </div>
+
+</div>
+
+
+<!-- =========================
+     SEPET MODAL
+========================= -->
+
+<div
+    id="cartModal"
+    class="modal"
+>
+
+    <div class="modal-box">
+
+        <button
+            class="modal-close"
+            data-close="cartModal"
+            type="button"
+            aria-label="Kapat"
+        >
+            ×
+        </button>
+
+        <p class="modal-kicker">
+            SENİN SEPETİN
+        </p>
+
+        <h2>
+            Siparişin
+        </h2>
+
+        <div
+            id="cartEmpty"
+            class="empty-state"
+        >
+
+            <div>
+                🛍️
+            </div>
+
+            <h3>
+                Sepetin boş.
+            </h3>
+
+            <p>
+                Menümüzden sevdiğin lezzetleri
+                seçmeye başlayabilirsin.
+            </p>
+
+        </div>
+
+
+        <div
+            id="cartItems"
+            class="panel-items"
+        ></div>
+
+
+        <div class="cart-footer">
+
+            <div class="cart-total-row">
+
+                <span>
+                    Toplam
+                </span>
+
+                <strong
+                    id="cartTotal"
+                >
+                    ₺0
+                </strong>
+
+            </div>
+
+
+            <button
+                id="checkoutButton"
+                class="primary-btn checkout-btn"
+                type="button"
+                disabled
+            >
+                Siparişi Tamamla
+            </button>
+
+        </div>
+
+    </div>
+
+</div>
+
+
+<!-- =========================
+     FAVORILER MODAL
+========================= -->
+
+<div
+    id="favoritesModal"
+    class="modal"
+>
+
+    <div class="modal-box">
+
+        <button
+            class="modal-close"
+            data-close="favoritesModal"
+            type="button"
+            aria-label="Kapat"
+        >
+            ×
+        </button>
+
+        <p class="modal-kicker">
+            FAVORİLERİN
+        </p>
+
+        <h2>
+            Sevdiğin lezzetler
+        </h2>
+
+
+        <div
+            id="favoritesEmpty"
+            class="empty-state"
+        >
+
+            <div>
+                ♡
+            </div>
+
+            <h3>
+                Henüz favorin yok.
+            </h3>
+
+            <p>
+                Beğendiğin ürünlerin kalbine basarak
+                onları burada saklayabilirsin.
+            </p>
+
+        </div>
+
+
+        <div
+            id="favoritesItems"
+            class="panel-items"
+        ></div>
+
+    </div>
+
+</div>
+
+
+<!-- =========================
+     BASARILI SIPARIS MODAL
+========================= -->
+
+<div
+    id="successModal"
+    class="modal"
+>
+
+    <div class="modal-box success-box">
+
+        <div class="success-check">
+            ✓
+        </div>
+
+        <h2>
+            Siparişin alındı!
+        </h2>
+
+        <p>
+            PAVUMİ ekibi siparişini hazırlamaya başladı.
+            Şimdiden afiyet olsun!
+        </p>
+
+        <div
+            id="orderNumber"
+            class="order-number"
+        >
+            Sipariş No: PAV-0000
+        </div>
+
+        <button
+            id="successClose"
+            class="primary-btn"
+            type="button"
+        >
+            Harika!
+        </button>
+
+    </div>
+
+</div>
+
+
+<!-- =========================
+     TOAST
+========================= -->
+
+<div
+    id="toast"
+    class="toast"
+>
+    İşlem başarılı.
+</div>
+
+
+<script src="script.js"></script>
+
+</body>
+</html>
